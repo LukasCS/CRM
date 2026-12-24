@@ -24,7 +24,7 @@ test('the push rules read from build-test-package.yml', () => {
     assert.ok(isTestable('cypress/e2e/ui/a.spec.js', patterns));
     assert.ok(isTestable('src/locale/i18n/de_DE.json', patterns), 'a push builds translations');
     assert.ok(!isTestable('.github/workflows/build-test-full.yml', patterns), 'a deleted workflow is not re-included');
-    for (const file of ['build-test-package.yml', 'test-cypress.yml', 'test-full-only.yml', 'ci-schedule.yml']) {
+    for (const file of ['build-test-package.yml', 'test-cypress.yml', 'test-full-only.yml', 'ci-schedule.yml', 'ci-image-publish.yml', 'docker-release.yml', 'docker-release-check.yml', 'release-bookkeeping.yml', 'release-prepare.yml', 'release-publish.yml', 'marketing-capture-assets.yml']) {
         assert.ok(isTestable(`.github/workflows/${file}`, patterns), `a later pattern re-includes ${file}`);
     }
 });

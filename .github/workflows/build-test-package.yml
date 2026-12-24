@@ -68,6 +68,13 @@ on:
       - '.github/workflows/test-cypress.yml'
       - '.github/workflows/test-full-only.yml'
       - '.github/workflows/ci-schedule.yml'
+      - '.github/workflows/ci-image-publish.yml'
+      - '.github/workflows/docker-release.yml'
+      - '.github/workflows/docker-release-check.yml'
+      - '.github/workflows/release-bookkeeping.yml'
+      - '.github/workflows/release-prepare.yml'
+      - '.github/workflows/release-publish.yml'
+      - '.github/workflows/marketing-capture-assets.yml'
   release:
     types: [published]
   workflow_dispatch:

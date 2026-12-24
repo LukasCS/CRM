@@ -73,6 +73,14 @@ const TEST_WORKFLOWS = [
     '.github/workflows/test-cypress.yml',
     '.github/workflows/test-full-only.yml',
     '.github/workflows/ci-schedule.yml',
+    // Workflows that publish, tag, or build images and packages: a syntax error ships.
+    '.github/workflows/ci-image-publish.yml',
+    '.github/workflows/docker-release.yml',
+    '.github/workflows/docker-release-check.yml',
+    '.github/workflows/release-bookkeeping.yml',
+    '.github/workflows/release-prepare.yml',
+    '.github/workflows/release-publish.yml',
+    '.github/workflows/marketing-capture-assets.yml',
 ];
 
 // PHP test files: the build job's fast regressions and the tooling tests in
